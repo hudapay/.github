@@ -6,7 +6,7 @@
 
 ### Payment Gateway for Bangladesh
 
-**Accept bKash, Nagad, Rocket & Upay on your own numbers — every payment verified automatically by SMS.**
+**Accept payments from ALL Bangladeshi mobile banking & bank providers on your own numbers — every payment verified automatically by SMS.**
 
 [![Website](https://img.shields.io/badge/Website-hudaestore.cyou-00a8e8?style=for-the-badge)](https://hudaestore.cyou)
 [![Trial](https://img.shields.io/badge/Free_Trial-3_Days-f59e0b?style=for-the-badge)](https://hudaestore.cyou)
@@ -19,7 +19,7 @@
 
 ## 💳 What is HudaPay?
 
-**HudaPay** is a Bangladeshi payment automation platform for online businesses. Merchants receive money **directly on their own bKash, Nagad, Rocket and Upay numbers** — no middleman holds the money — and each payment is **verified automatically by SMS within seconds**. Built for WooCommerce stores, SMM panels, gaming top-up shops and any Bangladeshi online business that takes mobile banking payments.
+**HudaPay** is a Bangladeshi payment automation platform for online businesses. Merchants receive money **directly on their own mobile banking and bank numbers — bKash, Nagad, Rocket, Upay, Tap, CellFin and every other Bangladeshi MFS & bank provider** — no middleman holds the money — and each payment is **verified automatically by SMS within seconds**. Built for WooCommerce stores, SMM panels, gaming top-up shops and any Bangladeshi online business that takes mobile banking payments.
 
 > **Keywords:** payment gateway Bangladesh · bKash payment gateway · Nagad auto verification · WooCommerce bKash plugin · mobile banking payment automation
 
@@ -27,7 +27,7 @@
 
 | Feature | Details |
 |---|---|
-| 📱 Own-number receiving | Money goes straight to the merchant's bKash / Nagad / Rocket / Upay |
+| 📱 Own-number receiving | Money goes straight to the merchant's own number — all Bangladeshi MFS & bank providers |
 | ⚡ Automatic SMS verification | Payment confirmed in seconds — no manual TrxID checking |
 | 🛡️ Scam Shield | Scam/phishing SMS quarantined; real payment SMS always pass |
 | 🎨 20 checkout themes | Including a premium 3D theme on Business plan and above |
@@ -55,13 +55,22 @@ Every plan includes a **3-day free trial**. Yearly billing saves **50%**. No sub
 
 ## ⬇️ Downloads & Releases
 
-| Product | Latest version | Get it |
-|---|---|---|
-| HudaPay SMS App (Android) | **v3.5.5** (Scam Shield) | [hudaestore.cyou](https://hudaestore.cyou) · GitHub Releases |
-| HudaPay for WooCommerce | **v1.2.1** | [hudaestore.cyou](https://hudaestore.cyou) |
-| HUDA Bulk SMS Sender | **v3.0.0** | [hudaestore.cyou](https://hudaestore.cyou) |
+### 🔌 Category: WordPress / WooCommerce Plugin
+**HudaPay for WooCommerce — v1.2.1**
+Add HudaPay checkout to your WooCommerce store: all Bangladeshi MFS & bank providers, automatic SMS verification, 20 checkout themes.
+⬇️ Download: [hudapay-woocommerce.zip](https://hudaestore.cyou/downloads/hudapay-woocommerce.zip)
 
-Full version history (34 SMS app versions, v1.0 → v3.5.5) is published in this organization's releases.
+### 📱 Category: Android App — Payment Verification
+**HudaPay SMS App (Android) — v3.5.5** (Scam Shield)
+Reads payment SMS on the merchant phone and verifies every provider's payment automatically within seconds.
+⬇️ Download: [HudaPay-SMS.apk](https://hudaestore.cyou/downloads/HudaPay-SMS.apk) · [GitHub Release v3.5.5](https://github.com/hudaestore/hudapay/releases/tag/sms-v3.5.5)
+
+### 💬 Category: Android App — Bulk Messaging
+**HUDA Bulk SMS Sender — v3.0.0**
+Send bulk SMS to customers from your own SIM: groups, templates, scheduling, auto order SMS.
+⬇️ Download: [HUDA-Bulk-SMS-Sender.apk](https://hudaestore.cyou/downloads/HUDA-Bulk-SMS-Sender.apk)
+
+Full version history (34 SMS app versions, v1.0 → v3.5.5) is in the [GitHub Releases](https://github.com/hudaestore/hudapay/releases) and [RELEASES.md](https://github.com/hudaestore/hudapay/blob/main/RELEASES.md).
 
 ## 🤖 Telegram
 
@@ -75,14 +84,17 @@ Full version history (34 SMS app versions, v1.0 → v3.5.5) is published in this
 - 💬 Human support every day on WhatsApp and Telegram
 - 🇧🇩 Bangladeshi business, serving customers since 2020
 
-## 💵 Payment Methods
+## 💵 Payment Methods — All Providers, Automatic Verification
 
-| Method | Verification |
-|---|---|
-| bKash | Automatic (SMS) |
-| Nagad | Automatic (SMS) |
-| Rocket | Automatic (SMS) |
-| Upay | Automatic (SMS) |
+**All Bangladeshi mobile banking (MFS) & bank providers are supported — every provider is verified automatically:**
+
+| Category | Providers | Verification |
+|---|---|---|
+| 📱 Mobile Banking (MFS) | bKash · Nagad · Rocket · Upay · Tap · CellFin · mCash · SureCash · OK Wallet · Trust Axiata Pay · MYCash | Automatic (SMS) |
+| 🏦 Banks | Islami Bank · City Bank · BRAC Bank · Dutch-Bangla Bank · Pubali Bank · Eastern Bank · Prime Bank · Southeast Bank · Bank Asia · Mutual Trust Bank · NRB Bank · Midland Bank · Sonali Bank · Janata Bank · Agrani Bank · Rupali Bank · UCBL · AB Bank · One Bank · Premier Bank · Standard Bank · Jamuna Bank · Mercantile Bank · NRBC Bank · Meghna Bank · Padma Bank · Union Bank · Global Islami Bank · Social Islami Bank · EXIM Bank · First Security Islami Bank · Shahjalal Islami Bank · Al-Arafah Islami Bank · ICB Islamic Bank | Automatic (SMS) |
+| 🇧🇩 All others | **And all other Bangladeshi banks & MFS providers** | Automatic (SMS) |
+
+In short: whichever Bangladeshi bank or mobile banking provider your customer pays from, HudaPay verifies it automatically — no manual TrxID checking for any provider.
 
 ## ❓ FAQ
 
@@ -105,6 +117,6 @@ Full version history (34 SMS app versions, v1.0 → v3.5.5) is published in this
 
 <div align="center">
 
-**HudaPay — Payment Gateway for Bangladesh** · bKash · Nagad · Rocket · Upay · Automatic Verification
+**HudaPay — Payment Gateway for Bangladesh** · All Bangladeshi Banks & MFS Providers · Automatic Verification
 
 </div>
